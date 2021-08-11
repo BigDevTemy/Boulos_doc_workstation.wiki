@@ -1,3 +1,4 @@
+
 # PRODUCT LIST
 
 This is the first phase of a product lifecycle.
@@ -40,6 +41,7 @@ The company currently have **12 (twelve) ** products, which are;
 ### New
 The following required fields are filled while creating a product.
    
+![New Product](https://boulos.ng/boulos_doc_images/productNew.JPG)
 ```
  - Grade Type (Select Option)
  - GSM (g/m2)
@@ -77,3 +79,21 @@ In the section the required fields for product creation are explained in details
   ```
     The optical nature of the product
   ```
+- Diameter (cm)
+    ```
+        This field captures the diameter of the hardroll (Jumboreel)
+    ```
+- Slice 
+    ```
+        The amount of slice the hardroll is divided into
+    ```
+
+### Edit
+
+    This section gives users the priviledge to edit product created
+    To edit a product, a single click is required to highlight the particular product and then click on the Edit Button.
+
+### Delete
+    Deletion of Product
+
+
