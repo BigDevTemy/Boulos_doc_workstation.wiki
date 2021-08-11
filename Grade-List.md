@@ -15,5 +15,35 @@ The below user level are granted access level:
 
 ```
 
-## Description Field
+## Navigation Button
+* New
+
+### New 
+The following fields are required to create a new grade.  
+```
+  - Grade Name
+  - Grade Type
+  - Grade
+```
+#### Field Description. 
+ 
+Grade Name
+```
+ This Text field contains/receive the name of the new Grade  from the users.
+```
+
+Grade Type
+
+```
+ This Text field requires the Grade type classification for the new grade to be created.  
+
+ The naming convention or nomenclature of a grade type is dependent on the Grade name.
+
+ The Grade name is created from the first letters of Grade type words.
+
+ For Instance:  
+  A Grade name **Premium Bathroom Tissue**  will have a Grade Type **PBT**
+
+```
+
 
