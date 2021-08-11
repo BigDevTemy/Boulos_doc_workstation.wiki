@@ -1,4 +1,3 @@
-
 # PRODUCT LIST
 
 This is the first phase of a product lifecycle.
@@ -56,10 +55,25 @@ The following required fields are filled while creating a product.
 In the section the required fields for product creation are explained in details.
 
 - Grade Type
+   ```
     This select option button contains all the products grade type already created .
-    **see [grade type](/Grade Types) 
--
+    
+    ```
+     
+- GSM (g/m2)
+     ```
+     Gram Square Meter is defined as the weight of paper per unit area. This is measured in gram per square meter.
+    ```
+- Ply
+    ``` 
+       The single unit of tissue paper that can not be separated.
+    ```
 
-
-
-
+- Handroll Width (cm)
+    ``` 
+      Handroll (Finished Goods is termed Jumboreel) width measured in centimeter.
+    ```
+- Brightness (% ISO)
+  ```
+    The optical nature of the product
+  ```
