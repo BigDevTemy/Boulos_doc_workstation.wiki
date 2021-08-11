@@ -1,7 +1,8 @@
 # Grade List
 
-This module is used to create new Grade Type.  
-At Default, the page automatically loads all created grade types.
+This module is used to create new Grade.  
+
+At Default, the page automatically loads all grades already created.
 
 ## User Access Level.
 
@@ -25,6 +26,9 @@ The following fields are required to create a new grade.
   - Grade Type
   - Grade
 ```
+
+![Add Grade](boulos-app/boulos_doc_images/addgrade.JPG)
+
 #### Field Description. 
  
    Grade Name  
